@@ -40,3 +40,8 @@ This repository combines project-specific engineering experience with the public
 - generic essays made entirely of common software-engineering slogans (low marginal value);
 - unreproduced hypotheses as rules;
 - copying project names, paths, commands, roles, session identifiers, or credentials into the public skills.
+
+## Language and runtime decisions
+
+- **Runtime:** DSH 0.4.0-rc.2 is the validated runtime. Its project-skill discovery was tested against both `.dsh/skills/<name>/SKILL.md` and `.agents/skills/<name>/SKILL.md`. Other Agent Skills clients use their own installation conventions; they are not claimed as validated.
+- **Language:** English is the canonical skill language for portability and consistency with the public Agent Skills examples reviewed. A Chinese README is provided for human review, while the normative instructions and references remain in English to avoid two drifting copies.

@@ -8,7 +8,7 @@ whenToUse: "Use when planning, executing, or reviewing changes to live servers, 
 
 This skill is a safety and judgment guide for production systems and security incidents. Project runbooks, server manuals, architecture docs, and access rules are authoritative. This skill helps you ask the right preflight questions and avoid known failure patterns; it does not grant permission to run destructive actions.
 
-If the work is an ordinary code change, use the development-experience skill if available.
+If the work is an ordinary code change, use the development-experience skill if available. During a live production incident, do not load or apply development guidance unless the user also requests a source-code change.
 
 ## Route the task
 
